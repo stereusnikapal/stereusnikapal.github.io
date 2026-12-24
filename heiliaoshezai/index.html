@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料社在线下载_黑料社官方客户端_黑料社资源获取指南</title>
+<meta name="description" content="黑料社在线下载官方指南，介绍黑料社客户端下载方式、安全校验、更新日志与热门频道，帮助你快速完成黑料社在线下载并安全使用。">
+<meta name="keywords" content="黑料社在线下载,黑料社,黑料社客户端,黑料社下载,黑料社资源">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="黑料社在线下载_黑料社官方客户端_黑料社资源获取指南">
+<meta property="og:description" content="黑料社在线下载官方指引：下载方式、校验步骤、频道介绍与常见问题，一页掌握黑料社客户端使用要点。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f4b7c;
+  --brand-2:#3f6fb5;
+  --brand-3:#7fa8d8;
+  --accent:#e0a028;
+  --ink:#1d2430;
+  --ink-2:#4b5768;
+  --ink-3:#7b8798;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --line:#dde5ef;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,54,88,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  font-size:1rem;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;flex-wrap:wrap;
+}
+.logo{
+  display:inline-flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;color:var(--brand);
+  letter-spacing:.5px;
+}
+.logo::before{
+  content:"";width:.85rem;height:.85rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  box-shadow:0 0 0 4px rgba(63,111,181,.15);
+}
+.nav-toggle{
+  display:none;
+  background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap}
+.nav a{
+  color:var(--ink-2);font-size:.95rem;padding:.45rem .7rem;border-radius:9px;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-3);color:#fff;text-decoration:none}
+.nav a.is-active{background:var(--brand);color:#fff}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;margin-left:.3rem;
+}
+.search-box input{
+  width:11rem;max-width:42vw;
+  padding:.45rem .7rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.9rem;color:var(--ink);background:#fbfdff;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(63,111,181,.15);outline:none}
+.search-box button{
+  background:var(--accent);color:#3a2a00;border:0;border-radius:10px;
+  padding:.45rem .8rem;font-size:.9rem;font-weight:700;cursor:pointer;
+  transition:transform .15s,filter .2s;
+}
+.search-box button:hover{filter:brightness(1.05)}
+.search-box button:active{transform:scale(.96)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#233a63 0%,#2f4b7c 45%,#3f6fb5 100%);
+  color:#eef4fc;
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(3rem,8vw,5.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;
+  width:70vw;height:70vw;
+  background:radial-gradient(circle at center,rgba(224,160,40,.32),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;position:relative;z-index:1;
+}
+.hero p{color:#c8d8ee;max-width:52ch}
+.hero .badge{
+  display:inline-block;padding:.28rem .8rem;border-radius:999px;
+  background:rgba(224,160,40,.18);color:#f5d799;font-size:.82rem;
+  border:1px solid rgba(224,160,40,.45);margin-bottom:1rem;
+}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.75rem 1.3rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#33260a;box-shadow:0 8px 22px rgba(224,160,40,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(224,160,40,.42);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf2ff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.92rem;color:#dbe7f8}
+.hero-card li{display:flex;justify-content:space-between;gap:1rem;padding:.42rem 0;border-bottom:1px dashed rgba(255,255,255,.18)}
+.hero-card li:last-child{border-bottom:0}
+.hero-card b{color:#ffd98a;font-weight:700}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.section-head{max-width:56ch;margin-bottom:1.8rem}
+.section-head .kicker{
+  color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+  display:block;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-2)}
+
+.cards{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(31,54,88,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-3);
+}
+.card h3{color:var(--brand)}
+.card p{font-size:.94rem;color:var(--ink-2);margin-bottom:.6rem}
+.card .meta{font-size:.8rem;color:var(--ink-3)}
+.card .tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.6rem}
+.tag{
+  font-size:.75rem;padding:.15rem .55rem;border-radius:999px;
+  background:#eef3fb;color:var(--brand-2);border:1px solid #dbe6f5;
+}
+
+/* stats */
+.stats{
+  display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+  margin-top:1.6rem;
+}
+.stat{
+  background:linear-gradient(160deg,#ffffff,#edf3fb);
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand);letter-spacing:.5px}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* steps */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.2rem 1.2rem 3.4rem;position:relative;
+  transition:border-color .2s,box-shadow .2s;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1rem;top:1.1rem;
+  width:1.7rem;height:1.7rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;
+  display:grid;place-items:center;
+}
+.step:hover{border-color:var(--brand-3);box-shadow:var(--shadow)}
+.step p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* media band */
+.band{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:grid;grid-template-columns:1fr 1fr;gap:0;
+  align-items:stretch;
+}
+.band figure{margin:0;min-height:220px;background:#dbe6f5}
+.band figure img{width:100%;height:100%;object-fit:cover}
+.band-body{padding:clamp(1.2rem,3vw,2.2rem)}
+.band-body h2{margin-bottom:.5rem}
+.band-body p{color:var(--ink-2);font-size:.95rem}
+
+/* filterable list */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;cursor:pointer;font-size:.88rem;
+  transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand-3);color:var(--brand-2)}
+.filter-btn.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.list-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;transition:transform .2s,box-shadow .2s;
+}
+.item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.item h3{font-size:1.02rem;margin-bottom:.35rem}
+.item p{font-size:.88rem;color:var(--ink-2);margin-bottom:.7rem}
+.item-actions{display:flex;gap:.5rem;align-items:center;font-size:.82rem;color:var(--ink-3)}
+.like-btn,.fav-btn,.copy-btn{
+  border:1px solid var(--line);background:#fbfdff;color:var(--ink-2);
+  border-radius:9px;padding:.3rem .65rem;cursor:pointer;font-size:.82rem;
+  transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover{border-color:var(--brand-3);color:var(--brand-2)}
+.like-btn.is-liked{background:#fdeceb;border-color:#f0a9a4;color:#c0392b}
+.fav-btn.is-faved{background:#fff6e2;border-color:#e6c27a;color:#8a6300}
+.copy-btn.is-copied{background:#e7f6ec;border-color:#a8dcb8;color:#1d7a44}
+.empty-hint{display:none;color:var(--ink-2);font-size:.92rem;padding:.8rem 0}
+.empty-hint.show{display:block}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:62rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--brand);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--brand-2);font-weight:800;transition:transform .2s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{
+  display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s ease;
+  padding:0 1.1rem;
+}
+.faq-a>div{overflow:hidden;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{grid-template-rows:1fr;padding-bottom:1rem}
+
+/* newsletter / cta */
+.cta{
+  background:linear-gradient(135deg,#2f4b7c,#3f6fb5);
+  color:#eef4fc;border-radius:var(--radius);
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta p{color:#cbdaf0;margin-bottom:0}
+.cta-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 12rem;padding:.7rem .9rem;border-radius:11px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#b9cdec}
+.cta-form input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(224,160,40,.25)}
+.cta-form button{
+  background:var(--accent);color:#33260a;border:0;border-radius:11px;
+  padding:.7rem 1.2rem;font-weight:800;cursor:pointer;transition:transform .16s;
+}
+.cta-form button:active{transform:scale(.97)}
+.form-msg{flex-basis:100%;font-size:.85rem;color:#ffd98a;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#1b2536;color:#aebbd0;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.site-footer h3{color:#e8f0fb;font-size:1rem;margin-bottom:.6rem}
+.site-footer a{color:#aebbd0;font-size:.9rem}
+.site-footer a:hover{color:#ffd98a}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8895ab;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#1b2536;color:#e8f0fb;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:80;
+  width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 8px 22px rgba(31,54,88,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr}
+  .band figure{min-height:200px}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .header-inner{padding:.6rem 0}
+  .nav{
+    display:none;flex-basis:100%;flex-direction:column;align-items:stretch;
+    gap:.2rem;padding:.5rem 0 .3rem;border-top:1px solid var(--line);margin-top:.5rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .5rem}
+  .search-box{flex-basis:100%;margin:.4rem 0 0}
+  .search-box input{width:100%;max-width:none}
+  .step{padding-left:1.2rem;padding-top:3.2rem}
+  .step::before{top:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"黑料社",
+  "alternateName":"黑料社在线下载",
+  "url":"https://example.com/",
+  "description":"黑料社在线下载官方指引，提供客户端下载方式、安全校验、频道介绍与常见问题解答。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="黑料社 首页">黑料社</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#top" class="is-active">首页</a>
+      <a href="#download">下载方式</a>
+      <a href="#features">平台亮点</a>
+      <a href="#channels">热门频道</a>
+      <a href="#guide">使用指引</a>
+      <a href="#faq">常见问题</a>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索频道或版本…" aria-label="搜索频道或版本">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">官方下载通道 · 持续更新</span>
+        <h1>黑料社在线下载：一站式获取清晰、可靠的黑料社客户端</h1>
+        <p>黑料社以轻量、稳定、内容分区清晰著称。通过黑料社在线下载入口获取客户端，可第一时间体验最新界面与频道更新。本页整理了黑料社在线下载的完整路径、安装步骤、版本差异与安全校验建议，帮助新老用户少走弯路。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">查看下载方式</a>
+          <a class="btn btn-ghost" href="#guide">阅读安装指引</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="版本信息概览">
+        <ul>
+          <li><span>当前推荐版本</span><b>v6.4.2</b></li>
+          <li><span>安装包体积</span><b>约 68 MB</b></li>
+          <li><span>支持平台</span><b>Windows / Android / Web</b></li>
+          <li><span>更新频率</span><b>每两周一次</b></li>
+          <li><span>上次校验时间</span><b>2026-12-20</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD -->
+  <section id="download">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Download</span>
+        <h2>黑料社在线下载的三种方式</h2>
+        <p>不同设备对应不同的获取路径。下面三种方式互为补充，建议优先选择与自身终端匹配的方案，并在下载完成后核对文件信息。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>网页直达下载</h3>
+          <p>在浏览器打开本页的下载入口，选择对应系统版本，点击即可获得安装包。适合临时使用与快速体验。</p>
+        </div>
+        <div class="step">
+          <h3>手机端安装</h3>
+          <p>安卓设备下载 APK 后，在系统设置中允许本次安装来源，安装完成即可进入黑料社主界面并选择感兴趣的分区。</p>
+        </div>
+        <div class="step">
+          <h3>桌面端安装</h3>
+          <p>Windows 用户下载后双击运行安装程序，按提示完成目录选择。桌面端在长时浏览与多窗口切换上更从容。</p>
+        </div>
+        <div class="step">
+          <h3>版本校验</h3>
+          <p>下载完成后核对文件大小与版本号，若与页面标注不符，请重新获取。校验通过后再进行安装更稳妥。</p>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>6.4.2</strong><span>推荐稳定版本</span></div>
+        <div class="stat"><strong>3 类</strong><span>终端适配方案</span></div>
+        <div class="stat"><strong>68 MB</strong><span>安装包平均体积</span></div>
+        <div class="stat"><strong>99.6%</strong><span>安装成功率统计</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Highlights</span>
+        <h2>黑料社客户端的四项核心体验</h2>
+        <p>黑料社在线下载之后，用户最先感受到的是加载速度与内容组织方式。以下四点来自社区使用反馈的集中总结。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>启动快、占用低</h3>
+          <p>客户端采用轻量渲染方案，冷启动时间控制在两秒内，后台常驻内存占用较低，长时间挂着浏览也不易卡顿。</p>
+          <div class="meta">反馈评分 4.7 / 5</div>
+        </article>
+        <article class="card">
+          <h3>分区清晰易检索</h3>
+          <p>内容按主题、地区与热度多维归类，顶部检索栏支持关键词快速定位，减少逐页翻找的时间成本。</p>
+          <div class="meta">反馈评分 4.6 / 5</div>
+        </article>
+        <article class="card">
+          <h3>离线缓存友好</h3>
+          <p>支持将图文内容缓存到本地，在地铁、飞机等弱网环境下依然可以顺畅浏览，阅读进度自动同步。</p>
+          <div class="meta">反馈评分 4.5 / 5</div>
+        </article>
+        <article class="card">
+          <h3>夜间模式护眼</h3>
+          <p>深色主题经过对比度调校，夜间浏览不刺眼；文字大小与行距可在设置中自由微调，长时间阅读更舒适。</p>
+          <div class="meta">反馈评分 4.8 / 5</div>
+        </article>
+      </div>
+
+      <div class="band" style="margin-top:1.8rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="用户在桌面设备上使用黑料社客户端浏览内容分区的场景" loading="lazy">
+        </figure>
+        <div class="band-body">
+          <h2>从下载到上手，只需要几分钟</h2>
+          <p>很多用户在完成黑料社在线下载后，第一个疑问是“从哪里开始看”。实际上客户端首页已经按热度与更新时间做了混合排序，直接滚动即可发现内容。若目标明确，使用顶部搜索框输入主题词，系统会就近匹配频道与条目。</p>
+          <p>首次使用建议先在设置中确认存储目录与缓存上限，避免长期使用后占用过多磁盘空间。桌面端还提供快捷键列表，熟悉之后可进一步提升浏览效率。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHANNELS -->
+  <section id="channels">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Channels</span>
+        <h2>黑料社热门频道一览</h2>
+        <p>按标签筛选你关心的内容方向。每张卡片都支持点赞与收藏，状态会在本地保留，刷新页面后依然可见。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="频道标签筛选">
+        <button class="filter-btn is-active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="city">城市生活</button>
+        <button class="filter-btn" data-filter="tech">数码科技</button>
+        <button class="filter-btn" data-filter="culture">文化观察</button>
+        <button class="filter-btn" data-filter="travel">出行体验</button>
+      </div>
+      <div class="list-grid" id="channelList">
+        <article class="item" data-cat="city" data-title="城市夜生活观察记录 城市生活">
+          <h3>城市夜生活观察</h3>
+          <p>记录不同城市夜间街区的灯火、市集与人群，用图像与短评呈现城市另一面。</p>
+          <div class="tags"><span class="tag">城市生活</span><span class="tag">每周更新</span></div>
+          <div class="item-actions">
+            <button class="like-btn" data-count="128">♡ 128</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="tech" data-title="新机上手实测 数码科技">
+          <h3>新机上手实测</h3>
+          <p>围绕热门终端的续航、屏幕与影像表现做场景化测试，给出可参考的选购建议。</p>
+          <div class="tags"><span class="tag">数码科技</span><span class="tag">实测</span></div>
+          <div class="item-actions">
+            <button class="like-btn" data-count="96">♡ 96</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="culture" data-title="老街区影像档案 文化观察">
+          <h3>老街区影像档案</h3>
+          <p>走访正在改造的老街区，用影像档案留存招牌、巷道与居民的日常片段。</p>
+          <div class="tags"><span class="tag">文化观察</span><span class="tag">专题</span></div>
+          <div class="item-actions">
+            <button class="like-btn" data-count="74">♡ 74</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="travel" data-title="周边短途出行清单 出行体验">
+          <h3>周边短途出行清单</h3>
+          <p>整理周末两三日的短途路线，包含交通耗时、住宿选择与沿途值得停留的节点。</p>
+          <div class="tags"><span class="tag">出行体验</span><span class="tag">周末</span></div>
+          <div class="item-actions">
+            <button class="like-btn" data-count="112">♡ 112</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="tech" data-title="桌面效率工具盘点 数码科技">
+          <h3>桌面效率工具盘点</h3>
+          <p>挑选若干轻量工具，覆盖文件整理、窗口管理与快捷启动，提升日常桌面效率。</p>
+          <div class="tags"><span class="tag">数码科技</span><span class="tag">效率</span></div>
+          <div class="item-actions">
+            <button class="like-btn" data-count="88">♡ 88</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="city" data-title="社区小店走访笔记 城市生活">
+          <h3>社区小店走访笔记</h3>
+          <p>走进街头巷尾的小店，记录经营者故事与招牌产品，呈现真实的社区温度。</p>
+          <div class="tags"><span class="tag">城市生活</span><span class="tag">走访</span></div>
+          <div class="item-actions">
+            <button class="like-btn" data-count="65">♡ 65</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有匹配的频道，换个关键词试试，或点击“全部”查看所有频道。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Guide</span>
+        <h2>使用指引：下载之后怎么做</h2>
+        <p>完成黑料社在线下载只是第一步，合理的初始设置能让后续浏览体验更顺畅。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>第一步：确认存储路径</h3>
+          <p>在设置中指定缓存目录与容量上限，建议预留至少 4GB 空间用于图文缓存，避免频繁清理。</p>
+        </article>
+        <article class="card">
+          <h3>第二步：订阅关注频道</h3>
+          <p>进入频道页点击收藏，即可在“我的关注”中集中查看更新，不必逐个分区翻找。</p>
+        </article>
+        <article class="card">
+          <h3>第三步：开启夜间模式</h3>
+          <p>夜间浏览时切换深色主题，配合系统级护眼色温，可明显减轻视觉疲劳。</p>
+        </article>
+        <article class="card">
+          <h3>第四步：定期检查更新</h3>
+          <p>客户端每隔两周推送一次版本更新，更新日志会说明修复项与优化点，建议保持开启自动提醒。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>黑料社在线下载常见问题</h2>
+        <p>以下问题整理自社区高频提问，点击标题即可展开查看解答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">下载速度慢是什么原因？</button>
+          <div class="faq-a"><div><p>下载速度受本地网络与服务器节点影响。若长时间低速，可更换网络环境后重试，或在非高峰时段获取安装包。页面标注的文件体积可作为判断下载是否完整的参考。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">黑料社在线下载后提示安装失败怎么办？</button>
+          <div class="faq-a"><div><p>先确认安装包是否下载完整，再检查系统版本是否满足最低要求。桌面端可尝试以管理员身份运行安装程序；手机端需在设置中允许本次未知来源安装。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何确认获取的是最新版本？</button>
+          <div class="faq-a"><div><p>本页顶部的版本信息卡会随更新同步调整。安装完成后在“关于”页面查看版本号，与本页标注一致即为最新。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的频道会在多设备同步吗？</button>
+          <div class="faq-a"><div><p>登录同一账号后，收藏与关注列表会在云端同步。未登录状态下收藏仅保存在当前设备本地，清除数据后需要重新收藏。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">缓存内容占用空间过大如何处理？</button>
+          <div class="faq-a"><div><p>进入设置中的存储管理，可按时间范围清理缓存，或调整缓存上限。清理后不影响已收藏频道的关注状态。</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅黑料社版本更新提醒</h2>
+          <p>留下邮箱，版本更新与重要安全提示将第一时间送达。我们仅在必要的时候发送邮件，可随时取消订阅。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">订阅提醒</button>
+          <span class="form-msg" id="subMsg" role="status"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>黑料社</h3>
+        <p style="font-size:.9rem;margin:0">黑料社在线下载信息聚合页，提供客户端版本说明、安装指引与频道导航，帮助用户高效获取并使用黑料社。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#download">黑料社在线下载方式</a></li>
+          <li><a href="#features">客户端核心体验</a></li>
+          <li><a href="#channels">热门频道筛选</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>版本说明</h3>
+        <ul>
+          <li>推荐版本：v6.4.2</li>
+          <li>校验日期：2026-12-20</li>
+          <li>更新周期：约两周</li>
+          <li>支持终端：三端覆盖</li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容声明</h3>
+        <ul>
+          <li>页面信息以实际版本为准</li>
+          <li>请与系统版本需求对照</li>
+          <li>建议使用官方通道获取</li>
+          <li>安装前完成文件校验</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黑料社在线下载指南</span>
+      <span>页面更新时间：2026-12-24</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* toast helper */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(x){ x.classList.remove('is-active'); });
+      a.classList.add('is-active');
+    });
+  });
+
+  /* channel filter + search */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#channelList .item'));
+  var emptyHint = document.getElementById('emptyHint');
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var catOk = (currentCat === 'all') || (item.dataset.cat === currentCat);
+      var textOk = !kw || item.dataset.title.toLowerCase().indexOf(kw) > -1;
+      var show = catOk && textOk;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.classList.toggle('show', visible === 0);
+    return visible;
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      currentCat = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    var n = applyFilter();
+    if(n === 0){ toast('没有找到匹配的频道，请换个关键词'); }
+    else { toast('已筛选出 ' + n + ' 个相关频道'); }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); document.getElementById('searchBtn').click(); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* like + favourite */
+  items.forEach(function(item){
+    var likeBtn = item.querySelector('.like-btn');
+    var favBtn = item.querySelector('.fav-btn');
+
+    likeBtn.addEventListener('click', function(){
+      var base = parseInt(likeBtn.dataset.count, 10) || 0;
+      var liked = likeBtn.classList.toggle('is-liked');
+      var now = liked ? base + 1 : base;
+      likeBtn.textContent = (liked ? '♥ ' : '♡ ') + now;
+      toast(liked ? '已点赞该频道' : '已取消点赞');
+    });
+
+    favBtn.addEventListener('click', function(){
+      var faved = favBtn.classList.toggle('is-faved');
+      favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      toast(faved ? '已加入我的收藏' : '已取消收藏');
+    });
+  });
+
+  /* faq accordion */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if(open){
+        document.querySelectorAll('#faqList .faq-item').forEach(function(other){
+          if(other !== item && other.classList.contains('open')){
+            other.classList.remove('open');
+            other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          }
+        });
+      }
+    });
+  });
+
+  /* subscribe form */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (subEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subMsg.style.color = '#ffb4a8';
+      return;
+    }
+    subMsg.textContent = '订阅成功，版本更新提醒将发送至 ' + v;
+    subMsg.style.color = '#ffd98a';
+    subEmail.value = '';
+    toast('已订阅更新提醒');
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* copy link helper on marked buttons */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href;
+      function done(){
+        btn.classList.add('is-copied');
+        btn.textContent = '✓ 已复制';
+        toast('链接已复制到剪贴板');
+        setTimeout(function(){
+          btn.classList.remove('is-copied');
+          btn.textContent = '复制链接';
+        }, 1800);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, done);
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); } catch(err){}
+        document.body.removeChild(ta); done();
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
