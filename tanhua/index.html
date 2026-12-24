@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探花官网_探花品牌资讯_探花品质服务</title>
+<meta name="description" content="探花官网品牌页面，汇集探花品牌历程、核心服务、产品系列、精选资讯与常见问题，呈现探花品质标准与服务体系。">
+<meta name="keywords" content="探花官网,探花品牌,探花服务,探花产品,探花资讯">
+<link rel="canonical" href="https://www.tanhua-official.example/">
+<meta name="theme-color" content="#173B57">
+<style>
+:root{
+  --ink:#173B57;
+  --ink-2:#1F4E6F;
+  --green:#2C8C7A;
+  --green-soft:#E4F2EF;
+  --amber:#D98A3D;
+  --amber-soft:#FBF0E2;
+  --paper:#F4F7F9;
+  --card:#FFFFFF;
+  --line:#D6E1E8;
+  --muted:#5C7184;
+  --shadow:0 10px 30px rgba(23,59,87,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+ul{margin:0;padding:0;list-style:none;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+/* 顶部栏 */
+.topbar{background:var(--ink);color:#EAF2F7;font-size:.85rem;}
+.topbar .container{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;justify-content:space-between;padding:.55rem 0;}
+.topbar button{
+  background:transparent;border:1px solid rgba(234,242,247,.45);color:#EAF2F7;
+  border-radius:999px;padding:.18rem .8rem;font-size:.8rem;cursor:pointer;transition:.25s;
+}
+.topbar button:hover,.topbar button:focus-visible{background:#EAF2F7;color:var(--ink);}
+/* 头部导航 */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(244,247,249,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.06em;color:var(--ink);display:flex;align-items:center;gap:.55rem;}
+.logo .dot{width:.75rem;height:.75rem;border-radius:50%;background:linear-gradient(135deg,var(--green),var(--amber));display:inline-block;}
+.nav-toggle{
+  display:none;background:var(--ink);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:1rem;cursor:pointer;
+}
+nav.main-nav ul{display:flex;flex-wrap:wrap;gap:.3rem 1.1rem;align-items:center;}
+nav.main-nav a{
+  font-size:.95rem;color:var(--ink-2);padding:.3rem .15rem;border-bottom:2px solid transparent;transition:.22s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--green);border-bottom-color:var(--green);}
+.nav-actions{display:flex;align-items:center;gap:.5rem;}
+.search-box{display:flex;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.25rem .35rem .25rem .8rem;}
+.search-box input{border:0;outline:0;background:transparent;font-size:.9rem;width:9rem;color:var(--ink);font-family:inherit;}
+.search-box button{
+  border:0;border-radius:999px;background:var(--green);color:#fff;padding:.35rem .8rem;font-size:.82rem;cursor:pointer;transition:.22s;
+}
+.search-box button:hover{background:#247468;}
+.search-box button:focus-visible{outline:3px solid rgba(44,140,122,.35);outline-offset:2px;}
+/* 首屏 */
+.hero{
+  background:linear-gradient(150deg,#173B57 0%,#1F4E6F 45%,#2C8C7A 100%);
+  color:#F2F8FB;padding:4.2rem 0 4.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -12% -30% auto;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(217,138,61,.35),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;position:relative;z-index:1;}
+.hero .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:#BFE3DA;border:1px solid rgba(191,227,218,.5);border-radius:999px;padding:.2rem .8rem;margin-bottom:1rem;}
+.hero h1{font-size:clamp(1.9rem,4.2vw,2.9rem);color:#fff;margin-bottom:.8rem;}
+.hero p{color:#DCEDF2;font-size:1.02rem;max-width:34em;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.6rem;font-size:.95rem;font-weight:600;
+  transition:transform .22s,box-shadow .22s,background .22s;cursor:pointer;border:0;font-family:inherit;
+}
+.btn-primary{background:var(--amber);color:#3A2410;box-shadow:0 8px 20px rgba(217,138,61,.35);}
+.btn-primary:hover{transform:translateY(-2px);background:#E79B52;}
+.btn-line{background:transparent;color:#EAF6F4;border:1px solid rgba(234,246,244,.65);}
+.btn-line:hover{background:rgba(234,246,244,.14);transform:translateY(-2px);}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 22px 48px rgba(9,28,42,.42);border:1px solid rgba(255,255,255,.18);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;}
+.hero-stats div{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:.9rem 1rem;}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;}
+.hero-stats span{font-size:.82rem;color:#CBE3EA;}
+/* 通用区块 */
+section{padding:3.6rem 0;}
+.sec-head{max-width:46em;margin-bottom:2rem;}
+.sec-head h2{font-size:clamp(1.4rem,3vw,2rem);color:var(--ink);}
+.sec-head p{color:var(--muted);margin:0;}
+.tag{display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--green);font-weight:700;margin-bottom:.4rem;}
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#BFD5DF;}
+.card figure{margin:0;overflow:hidden;aspect-ratio:16/10;background:#DCE7ED;}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover figure img{transform:scale(1.05);}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+.card-body h3{font-size:1.06rem;margin:0;}
+.card-body p{font-size:.9rem;color:var(--muted);margin:0;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.8rem;color:var(--muted);}
+.pill{background:var(--green-soft);color:#1F6B5E;border-radius:999px;padding:.16rem .65rem;font-size:.75rem;font-weight:700;}
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;align-items:center;}
+.filter-btn{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.86rem;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.filter-btn:hover{border-color:var(--green);color:var(--green);}
+.filter-btn.active{background:var(--ink);border-color:var(--ink);color:#fff;}
+.filter-hint{font-size:.84rem;color:var(--muted);margin-left:.2rem;}
+/* 品牌介绍 */
+.about{background:linear-gradient(180deg,#EEF4F7 0%,#F4F7F9 100%);}
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:2.4rem;align-items:center;}
+.about-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+.about-list{display:grid;gap:.9rem;margin-top:1.2rem;}
+.about-list li{display:flex;gap:.85rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;}
+.about-list b{color:var(--ink);display:block;font-size:.98rem;}
+.about-list span{font-size:.88rem;color:var(--muted);}
+.num{
+  flex:0 0 auto;width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--amber-soft);color:#9A5B16;font-weight:800;font-size:.88rem;
+}
+/* 服务表格化 */
+.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.service-item{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--green);
+  border-radius:14px;padding:1.15rem 1.1rem;transition:.25s;
+}
+.service-item:hover{box-shadow:var(--shadow);transform:translateY(-4px);}
+.service-item h3{font-size:1rem;margin-bottom:.35rem;}
+.service-item p{font-size:.87rem;color:var(--muted);margin:0;}
+/* 互动条 */
+.interact-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.15rem;margin-top:1.6rem;
+}
+.interact-bar button{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);background:#FBFDFE;
+  border-radius:999px;padding:.5rem 1.05rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;
+  transition:.22s;font-family:inherit;
+}
+.interact-bar button:hover{border-color:var(--green);color:var(--green);background:var(--green-soft);}
+.interact-bar button.on{background:var(--ink);color:#fff;border-color:var(--ink);}
+.interact-bar .count{font-variant-numeric:tabular-nums;font-weight:700;}
+/* FAQ */
+.faq{background:linear-gradient(180deg,#F4F7F9,#EAF2F5);}
+.faq-list{display:grid;gap:.8rem;max-width:56em;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font-family:inherit;font-size:.98rem;font-weight:700;
+  color:var(--ink);padding:1rem 1.15rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:.2s;
+}
+.faq-q:hover{color:var(--green);}
+.faq-q .ico{flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--green-soft);color:#1F6B5E;display:grid;place-items:center;font-size:.85rem;transition:transform .3s;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);background:var(--green);color:#fff;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.15rem;}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1.1rem;}
+.faq-a p{font-size:.9rem;color:var(--muted);margin:0;}
+/* 数据条 */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem;}
+.metric{background:var(--ink);color:#E8F1F6;border-radius:14px;padding:1.1rem 1.15rem;}
+.metric strong{display:block;font-size:1.6rem;color:#fff;font-variant-numeric:tabular-nums;}
+.metric span{font-size:.82rem;color:#AEC8D5;}
+/* 时间线 */
+.timeline{display:grid;gap:1rem;margin-top:1.4rem;}
+.tl-item{display:grid;grid-template-columns:5.2rem 1fr;gap:1.2rem;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.15rem;}
+.tl-year{font-weight:800;color:var(--green);font-size:1.02rem;}
+.tl-item h3{font-size:.98rem;margin-bottom:.2rem;}
+.tl-item p{font-size:.88rem;color:var(--muted);margin:0;}
+/* Footer */
+footer.site{background:var(--ink);color:#C7DBE6;padding:3.2rem 0 1.6rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:2rem;}
+footer.site h4{color:#fff;font-size:.98rem;margin-bottom:.9rem;}
+footer.site ul{display:grid;gap:.5rem;}
+footer.site a{font-size:.88rem;color:#B6CEDB;transition:.2s;}
+footer.site a:hover{color:#fff;}
+.foot-about p{font-size:.88rem;color:#A9C3D2;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.1rem;font-size:.8rem;color:#94B0C1;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;}
+/* 回顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--green);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 22px rgba(44,140,122,.42);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.28s;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0);}
+#toTop:hover{background:#247468;}
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:99;
+  background:rgba(23,59,87,.94);color:#fff;padding:.65rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;visibility:hidden;transition:.28s;pointer-events:none;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid,.about-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .service-grid,.metrics{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(23,59,87,.14);max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  nav.main-nav.open{max-height:32rem;}
+  nav.main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;gap:.2rem;}
+  nav.main-nav a{display:block;padding:.6rem .2rem;border-bottom:1px solid var(--line);}
+  .nav-row{position:relative;flex-wrap:wrap;}
+  .search-box input{width:6.2rem;}
+  .hero{padding:3rem 0 3.4rem;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .service-grid,.metrics{grid-template-columns:1fr;}
+  .tl-item{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  section{padding:2.6rem 0;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"探花官网",
+  "url":"https://www.tanhua-official.example/",
+  "description":"探花官网品牌页面，汇集探花品牌历程、核心服务、产品系列、精选资讯与常见问题，呈现探花品质标准与服务体系。",
+  "foundingDate":"2014",
+  "areaServed":"中国",
+  "sameAs":["https://www.tanhua-official.example/about"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>探花官网 · 品质标准与服务档案 · 2026 年 12 月更新</span>
+    <div style="display:flex;gap:.6rem;flex-wrap:wrap;">
+      <button type="button" id="copyLink">复制本页链接</button>
+      <button type="button" id="shareTip">分享给朋友</button>
+    </div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="container nav-row">
+    <a class="logo" href="#top"><span class="dot"></span>探花官网</a>
+    <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌历程</a></li>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#services">核心服务</a></li>
+        <li><a href="#news">精选资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系档案</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <form class="search-box" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="筛选资讯/产品" aria-label="站内筛选">
+        <button type="submit">筛选</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">THN BRAND OFFICIAL</span>
+        <h1 id="heroTitle">探花官网：以标准定义品质的品牌主页</h1>
+        <p>探花官网是一个长期运营的品牌档案与服务平台，围绕产品研发、服务交付、内容筛选三条主线，建立可追溯的品质记录。自 2014 年起，探花持续推进工艺标准化与体验一致性建设，让每一次选择都有据可查。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#products">查看产品系列</a>
+          <a class="btn btn-line" href="#brand">了解品牌历程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 年</strong><span>连续运营时间</span></div>
+          <div><strong>86 项</strong><span>工艺与检测节点</span></div>
+          <div><strong>97.4%</strong><span>服务按期交付率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1200&q=70" alt="探花官网品牌形象：整洁明亮的工作空间与协作场景" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="brand" class="about" aria-labelledby="brandTitle">
+    <div class="container about-grid">
+      <figure class="about-figure">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1100&q=70" alt="探花品牌团队围绕新品方案进行讨论的现场" loading="lazy">
+      </figure>
+      <div>
+        <div class="sec-head">
+          <span class="tag">品牌历程</span>
+          <h2 id="brandTitle">探花官网记录的品牌成长路径</h2>
+          <p>从一间小型工作室到覆盖多区域的交付网络，探花始终把“可验证的品质”放在第一位。品牌档案中保留了每一次工艺迭代的说明与结果，供查阅对照。</p>
+        </div>
+        <ul class="about-list">
+          <li><span class="num">01</span><div><b>标准先行</b><span>先确立原料与工艺标准，再进入批量阶段，避免标准随生产节奏让步。</span></div></li>
+          <li><span class="num">02</span><div><b>过程留痕</b><span>关键节点全部留存记录，探花官网对外提供公开的质检说明与更新日志。</span></div></li>
+          <li><span class="num">03</span><div><b>体验一致</b><span>同一系列在不同区域保持一致的交付流程与验收口径，减少地域差异。</span></div></li>
+          <li><span class="num">04</span><div><b>长期服务</b><span>产品交付不是终点，探花官网提供持续的使用支持与档案查询入口。</span></div></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container">
+      <div class="metrics">
+        <div class="metric"><strong>2014</strong><span>探花品牌创立年份</span></div>
+        <div class="metric"><strong>1,240+</strong><span>累计交付项目数</span></div>
+        <div class="metric"><strong>28 城</strong><span>服务覆盖城市</span></div>
+        <div class="metric"><strong>4.8 / 5</strong><span>年度体验评价</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" aria-labelledby="productsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">产品系列</span>
+        <h2 id="productsTitle">探花官网产品矩阵一览</h2>
+        <p>探花官网将产品划分为日常款、进阶款与定制款三条线，每一条线对应不同的使用场景与工艺投入。点击下方标签可快速筛选。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="产品分类筛选">
+        <button class="filter-btn active" type="button" data-filter="all">全部</button>
+        <button class="filter-btn" type="button" data-filter="daily">日常款</button>
+        <button class="filter-btn" type="button" data-filter="advance">进阶款</button>
+        <button class="filter-btn" type="button" data-filter="custom">定制款</button>
+        <span class="filter-hint" id="productHint">当前显示全部系列</span>
+      </div>
+
+      <div class="grid-3" id="productGrid">
+        <article class="card" data-cat="daily" data-key="日常 基础 轻量 探花">
+          <figure><img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=900&q=70" alt="探花日常款产品：轻量手作系列陈列特写" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="pill">日常款</span>
+            <h3>探花·轻量手作系列</h3>
+            <p>面向高频使用场景，控制单件重量与结构复杂度，工艺重心放在耐用性与手感一致性上。</p>
+            <div class="card-meta"><span>交付周期 7–10 天</span><span>编号 TH-D01</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="daily" data-key="日常 便携 收纳 探花">
+          <figure><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="探花便携收纳款产品在桌面使用的场景图" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="pill">日常款</span>
+            <h3>探花·便携收纳款</h3>
+            <p>强调随行与收纳的便利，结构可折叠，适合通勤与短途出行，配件通用率较高。</p>
+            <div class="card-meta"><span>交付周期 5–8 天</span><span>编号 TH-D07</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="advance" data-key="进阶 精工 复合 探花">
+          <figure><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=70" alt="探花进阶款精工系列产品的多层复合结构细节" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="pill">进阶款</span>
+            <h3>探花·精工复合系列</h3>
+            <p>引入多层复合工艺与双重质检节点，面向对细节与耐用度有更高要求的用户。</p>
+            <div class="card-meta"><span>交付周期 12–18 天</span><span>编号 TH-A02</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="advance" data-key="进阶 静音 结构 探花">
+          <figure><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=70" alt="探花静音结构进阶款产品的内部构造示意" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="pill">进阶款</span>
+            <h3>探花·静音结构系列</h3>
+            <p>优化接触面与阻尼配置，降低使用过程中的多余声响，适合安静环境下的长时间使用。</p>
+            <div class="card-meta"><span>交付周期 14–20 天</span><span>编号 TH-A05</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="custom" data-key="定制 专属 刻字 探花">
+          <figure><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="探花定制款专属刻字服务的沟通与确认环节" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="pill">定制款</span>
+            <h3>探花·专属刻字定制</h3>
+            <p>支持标识与文字定制，先出样再确认，定制环节单独建档，便于后续查询与补配。</p>
+            <div class="card-meta"><span>交付周期 20–28 天</span><span>编号 TH-C01</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="custom" data-key="定制 礼盒 配套 探花">
+          <figure><img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=900&q=70" alt="探花礼盒配套定制方案的外包装与内衬展示" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="pill">定制款</span>
+            <h3>探花·礼盒配套方案</h3>
+            <p>为成组需求提供统一包装与内衬方案，配套说明卡与编号体系，保持成套观感一致。</p>
+            <div class="card-meta"><span>交付周期 22–30 天</span><span>编号 TH-C06</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="interact-bar">
+        <button type="button" id="likeBtn" aria-pressed="false">♥ 点赞 <span class="count" id="likeCount">1268</span></button>
+        <button type="button" id="favBtn" aria-pressed="false">☆ 收藏产品页</button>
+        <button type="button" id="copyLink2">复制链接</button>
+        <span class="filter-hint">探花官网内容每季度更新一次</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">核心服务</span>
+        <h2 id="servicesTitle">探花官网服务体系的四个支点</h2>
+        <p>探花的服务体系围绕咨询、交付、维护与档案四条线展开，形成完整闭环，让用户在每个阶段都能找到对应入口。</p>
+      </div>
+      <div class="service-grid">
+        <div class="service-item">
+          <h3>需求咨询</h3>
+          <p>先明确使用场景与预算边界，再给出可选方案，避免配置冗余或不足。</p>
+        </div>
+        <div class="service-item">
+          <h3>标准化交付</h3>
+          <p>按统一流程推进，关键节点确认后再进入下一步，交付节奏可预期。</p>
+        </div>
+        <div class="service-item">
+          <h3>维护支持</h3>
+          <p>提供使用指导与常规维护建议，配件更换沿用原编号体系，便于匹配。</p>
+        </div>
+        <div class="service-item">
+          <h3>档案查询</h3>
+          <p>探花官网保留产品与服务记录，可按键号查询工艺说明与交付信息。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle" style="background:linear-gradient(180deg,#EEF4F7,#F4F7F9);">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">精选资讯</span>
+        <h2 id="newsTitle">探花官网近期资讯与动态</h2>
+        <p>围绕工艺更新、服务调整与使用建议，探花官网持续发布可直接参考的公开信息。</p>
+      </div>
+      <div class="grid-2" id="newsGrid">
+        <article class="card" data-key="工艺 更新 复合 探花 2026">
+          <figure><img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=70" alt="探花工艺更新公告配图：工作人员检查复合层工艺样本" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="pill">工艺动态</span>
+            <h3>探花完成复合层工艺的第三次标定</h3>
+            <p>本次标定调整了层间压合顺序与静置时长，探花官网同步更新了进阶款系列的说明文档，测试数据显示结构稳定性有小幅提升。</p>
+            <div class="card-meta"><span>2026-12-18</span><span>阅读 3 分钟</span></div>
+          </div>
+        </article>
+        <article class="card" data-key="服务 城市 交付 探花 2026">
+          <figure><img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=900&q=70" alt="探花服务网络扩展资讯配图：城市街区与物流配送场景" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="pill">服务动态</span>
+            <h3>探花服务网络新增四座城市的交付节点</h3>
+            <p>新节点沿用既有验收口径，交付流程与记录方式保持一致。探花官网的档案查询入口已同步开放，支持按城市检索。</p>
+            <div class="card-meta"><span>2026-12-09</span><span>阅读 4 分钟</span></div>
+          </div>
+        </article>
+        <article class="card" data-key="使用 维护 建议 探花 指南">
+          <figure><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="探花日常维护建议资讯配图：桌面整理与清洁工具" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="pill">使用建议</span>
+            <h3>日常款产品的清洁与存放要点整理</h3>
+            <p>多数使用损耗来自不当清洁与长期挤压存放。探花整理了六条可执行建议，帮助延长日常款产品的稳定使用周期。</p>
+            <div class="card-meta"><span>2026-11-27</span><span>阅读 2 分钟</span></div>
+          </div>
+        </article>
+        <article class="card" data-key="定制 刻字 流程 探花 说明">
+          <figure><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="探花定制刻字流程资讯配图：设计稿确认沟通" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="pill">定制说明</span>
+            <h3>专属刻字定制的三阶段确认流程</h3>
+            <p>设计稿确认、开模试刻与成品复检三个阶段各自留档，探花官网建议在确认设计稿时一次性明确字体与位置，减少返工。</p>
+            <div class="card-meta"><span>2026-11-15</span><span>阅读 3 分钟</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="tlTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">发展节点</span>
+        <h2 id="tlTitle">探花官网公开的品牌时间线</h2>
+        <p>以下节点均可在探花官网的品牌档案中查到对应的说明文档。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item"><div class="tl-year">2014</div><div><h3>探花品牌成立</h3><p>以手作工艺为起点，确立第一版原料与工序标准。</p></div></div>
+        <div class="tl-item"><div class="tl-year">2018</div><div><h3>建立质检留痕制度</h3><p>关键工序全部留存记录，首次对外公开质检说明。</p></div></div>
+        <div class="tl-item"><div class="tl-year">2022</div><div><h3>服务网络扩展至多城</h3><p>统一验收口径，降低区域之间的体验差异。</p></div></div>
+        <div class="tl-item"><div class="tl-year">2026</div><div><h3>探花官网档案查询上线</h3><p>支持按键号检索工艺说明、交付记录与维护建议。</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faqTitle">关于探花官网的常见疑问</h2>
+        <p>点击问题展开查看说明，内容随档案更新同步调整。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">探花官网是否提供产品编号查询？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以。探花官网的档案查询入口支持按键号检索，返回工艺说明、交付时间与维护建议三类信息，查询结果与纸质说明卡保持一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">日常款与进阶款的主要差异体现在哪里？<span class="ico">+</span></button>
+          <div class="faq-a"><p>主要差异在工艺层级与质检节点数量。日常款侧重轻量与高频使用，进阶款增加复合层工艺与双重质检，交付周期相应延长。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">定制款为什么需要分阶段确认？<span class="ico">+</span></button>
+          <div class="faq-a"><p>定制涉及刻字与包装方案，分阶段确认可以把偏差控制在早期。探花在试刻环节提供样件，确认后再进入批量制作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">探花官网的资讯多久更新一次？<span class="ico">+</span></button>
+          <div class="faq-a"><p>工艺与服务动态按季度整理发布，使用建议与定制说明根据实际情况补充，整体保持每月至少一次的内容更新频率。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何联系探花获取方案建议？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可通过页面底部的联系档案入口留言，说明使用场景与预算边界，探花会给出两到三个可选方向供对比参考。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">联系档案</span>
+        <h2 id="contactTitle">与探花官网保持联系</h2>
+        <p>探花官网保留公开的联系与档案说明，方便随时核对服务信息与内容版本。</p>
+      </div>
+      <div class="grid-3">
+        <div class="service-item">
+          <h3>咨询入口</h3>
+          <p>工作日 09:00–18:00 可提交需求，探花会在一个工作日内给出方向性建议。</p>
+        </div>
+        <div class="service-item">
+          <h3>档案核对</h3>
+          <p>如需核对产品编号或交付记录，可提供键号，探花官网将回传对应档案摘要。</p>
+        </div>
+        <div class="service-item">
+          <h3>内容反馈</h3>
+          <p>发现资讯说明与实物不符，可提交反馈，探花会复核并更新页面内容。</p>
+        </div>
+      </div>
+      <div class="interact-bar">
+        <button type="button" id="reportBtn">提交内容反馈</button>
+        <button type="button" id="copyLink3">复制本页链接</button>
+        <span class="filter-hint">探花官网内容以实际档案为准</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <h4>探花官网</h4>
+        <p>探花官网是品牌对外公开的信息门户，记录工艺标准、服务流程与产品档案，为用户提供可核对、可追溯的参考依据。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#brand">品牌历程</a></li>
+          <li><a href="#products">产品系列</a></li>
+          <li><a href="#services">核心服务</a></li>
+          <li><a href="#news">精选资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#timeline">发展节点</a></li>
+          <li><a href="#contact">联系档案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>信息说明</h4>
+        <ul>
+          <li><a href="#top">返回页面顶部</a></li>
+          <li><a href="#products">产品编号体系</a></li>
+          <li><a href="#services">服务交付口径</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 探花官网 · 品牌信息与档案说明</span>
+      <span>页面内容更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+  document.getElementById('copyLink2').addEventListener('click', copyLink);
+  document.getElementById('copyLink3').addEventListener('click', copyLink);
+
+  /* 分享提示 */
+  document.getElementById('shareTip').addEventListener('click', function(){
+    showToast('已生成分享提示：可复制链接发送给好友');
+  });
+
+  /* 产品筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var productCards = document.querySelectorAll('#productGrid .card');
+  var productHint = document.getElementById('productHint');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      var shown = 0;
+      productCards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      productHint.textContent = '当前显示 ' + shown + ' 个系列';
+    });
+  });
+
+  /* 搜索筛选（同时过滤产品与资讯） */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var newsCards = document.querySelectorAll('#newsGrid .card');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = searchInput.value.trim();
+    if(!kw){
+      productCards.forEach(function(c){ c.style.display=''; });
+      newsCards.forEach(function(c){ c.style.display=''; });
+      productHint.textContent = '已清空筛选，显示全部内容';
+      showToast('已显示全部内容');
+      return;
+    }
+    var pCount = 0, nCount = 0;
+    productCards.forEach(function(card){
+      var text = (card.textContent + ' ' + (card.getAttribute('data-key')||'')).toLowerCase();
+      var match = text.indexOf(kw.toLowerCase()) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) pCount++;
+    });
+    newsCards.forEach(function(card){
+      var text = (card.textContent + ' ' + (card.getAttribute('data-key')||'')).toLowerCase();
+      var match = text.indexOf(kw.toLowerCase()) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) nCount++;
+    });
+    productHint.textContent = '筛选“' + kw + '”：产品 ' + pCount + ' 项，资讯 ' + nCount + ' 条';
+    showToast('筛选完成：产品 ' + pCount + ' 项，资讯 ' + nCount + ' 条');
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var base = 1268;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? base + 1 : base;
+    showToast(liked ? '已点赞，感谢支持探花官网' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏产品页' : '☆ 收藏产品页';
+    showToast(faved ? '已加入收藏，可稍后回看' : '已取消收藏');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 内容反馈 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    showToast('反馈入口已记录，探花官网将在复核后更新内容');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
